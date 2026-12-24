@@ -45,7 +45,7 @@ Decisions HUD puts Claude Code's questions, approvals and finished work on MemoM
 |---|---|
 | Press | Next |
 | Double press | Select; on the main screen, switch between away and at the PC |
-| Nod / shake | Yes / no |
+| Nod / shake | Yes / no when something is asked; on other screens, a shake goes back |
 | Hold | Read aloud; on the main screen, hide or show the display |
 | Quick look up / down | Move through the session list |
 | Quick look left / right | Switch screens |
