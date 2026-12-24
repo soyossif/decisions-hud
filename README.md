@@ -9,12 +9,16 @@ Decisions HUD puts Claude Code's questions, approvals and finished work on MemoM
   <img src="images/question.png" width="49%" alt="A multiple-choice question about which database to use">
 </p>
 <p>
-  <img src="images/sessions.png" width="49%" alt="List of coding sessions: two working, two done">
+  <img src="images/sessions.png" width="49%" alt="The session list: New chat on top, then two sessions working and one done">
   <img src="images/last-reply.png" width="49%" alt="The last reply of a session, ready to read or hear">
 </p>
 <p>
+  <img src="images/new-chat.png" width="49%" alt="A new chat: already listening, with a list of project folders to pick from">
+  <img src="images/new-chat-sending.png" width="49%" alt="The spoken request as text, with the folder it will start in, about to send">
+</p>
+<p>
   <img src="images/voice-listening.png" width="49%" alt="Recording a voice reply to a session">
-  <img src="images/voice-sending.png" width="49%" alt="The spoken reply as text, sending in 4 seconds unless cancelled">
+  <img src="images/voice-sending.png" width="49%" alt="The spoken reply as text, about to send unless changed">
 </p>
 
 *Screens as drawn for the MemoMind One display (600×350, green monochrome), captured in MemoMind's simulator with example data.*
@@ -25,7 +29,9 @@ Decisions HUD puts Claude Code's questions, approvals and finished work on MemoM
 - **Risky actions take two steps.** Deleting, pushing, installing and similar need a nod *and* a double press.
 - **Questions.** Multiple-choice questions show one at a time, each with its options.
 - **Suggested answers.** A small, fast decision model suggests an answer and shows how sure it is. You decide.
-- **Reply by voice.** Say what you want to a question, a finished session or one that's still working. The text shows for 5 seconds, then sends itself; press or shake cancels. On an approval, a voice reply means "no, do this instead".
+- **New chat by voice.** Start a Claude Code chat from the top of the session list. It listens right away; name a project and it starts in that folder, or pick one from the list. Without either, it starts from scratch.
+- **Reply by voice.** Say what you want to a question, a finished session or one that's still working. The text shows for 5 to 15 seconds, depending on its length, then sends itself. Say it again, send it right away or cancel. On an approval, a voice reply means "no, do this instead".
+- **Answers out loud.** Ask by voice and the answer comes back as a short spoken one, read to you as soon as it's ready.
 - **All your sessions at a glance.** See which are working, waiting or done, open one to read its last reply, or stop it.
 - **What next?** When a session finishes, pick one of its suggested follow-ups or let it rest.
 - **Reads aloud.** Hold the button and it reads the chat to you, turning pages as it goes. A switch in the phone app makes it start by itself.
@@ -44,23 +50,26 @@ Decisions HUD puts Claude Code's questions, approvals and finished work on MemoM
 | Quick look up / down | Move through the session list |
 | Quick look left / right | Switch screens |
 
+While a spoken message waits to send: press says it again, double press sends it now, shake cancels.
+
 A quick look is a glance out and straight back. Looking around normally does nothing.
 
 ## Phone app
 
 <p>
-  <img src="images/phone-main.png" width="32%" alt="Phone app: away switch, reading aloud switch, live preview of the glasses">
+  <img src="images/phone-main.png" width="32%" alt="Phone app: away switch, reading aloud, permissions for new chats, live preview of the glasses">
   <img src="images/phone-connect.png" width="32%" alt="Phone app: pairing with the PC and connection state">
 </p>
 
 - **Where am I?** Send prompts to the glasses now, only when the PC has been idle for 2 minutes, or keep them on the PC.
-- **Reading aloud:** choose whether chats and questions are read out by themselves.
+- **Reading aloud:** choose whether chats and questions are read out by themselves. Answers to something you said always are.
+- **New chats by voice:** let them work without asking, or have Claude check each step.
 - **Live preview** of the glasses, with buttons that do the same as each press, nod or shake.
 - **Pairing** with a 6-digit code shown on the PC.
 
 ## It stays out of the way
 
-- **Only when you're away.** At the PC, Claude Code's normal dialogs appear as usual. Come back while something is waiting and it returns to the PC.
+- **Only when you're away.** At the PC, Claude Code's normal dialogs appear as usual, except for chats you're talking to by voice. Come back while something is waiting and it returns to the PC.
 - **Nothing gets stuck.** If the glasses or the PC program are off, Claude Code carries on as normal.
 - **No accidental answers.** A nod or double press only counts once the glasses have really shown that screen.
 
